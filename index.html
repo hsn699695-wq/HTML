@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hossam Hassan | Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --neon: #00ff88; --dark: #050505; --card: #111111; }
+        body { background-color: var(--dark) !important; color: white !important; font-family: 'Poppins', sans-serif; overflow-x: hidden; }
+        .navbar { background: rgba(5, 5, 5, 0.95) !important; border-bottom: 1px solid #222; padding: 15px 0; }
+        .navbar-brand { color: var(--neon) !important; font-weight: 800; font-size: 1.8rem; }
+        .nav-link { color: white !important; margin: 0 10px; transition: 0.3s; }
+        .nav-link:hover, .nav-link.active { color: var(--neon) !important; }
+        .hero-section { min-height: 100vh; padding: 150px 0 100px 0; }
+        .profile-frame { border: 5px solid var(--neon); border-radius: 30px; box-shadow: 0 0 40px var(--neon); transition: 0.5s; max-width: 100%; }
+        .profile-frame:hover { transform: rotate(-3deg) scale(1.05); }
+        .text-neon { color: var(--neon) !important; text-shadow: 0 0 10px rgba(0,255,136,0.5); }
+        .btn-neon { background: var(--neon) !important; color: black !important; font-weight: 800; border-radius: 50px; padding: 15px 40px; text-decoration: none; display: inline-block; transition: 0.3s; border: none; }
+        .btn-neon:hover { box-shadow: 0 0 30px var(--neon); transform: translateY(-5px); }
+        .glass-card { background: var(--card); border: 1px solid #222; padding: 30px; border-radius: 20px; transition: 0.4s; height: 100%; }
+        .glass-card:hover { border-color: var(--neon); transform: translateY(-10px); }
+        .reveal { opacity: 0; transform: translateY(50px); transition: 1s all ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">HOSSAM<span style="color:white">.</span></a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 reveal">
+                    <h5 class="text-neon fw-bold mb-3">WELCOME TO MY WORLD</h5>
+                    <h1 class="display-2 fw-bold mb-4">I'm <span class="text-neon">Hossam Hassan</span></h1>
+                    <h3 class="mb-4 text-white">Front-End Developer & UI/UX Specialist</h3>
+                    <p class="lead text-secondary mb-5">Building high-end digital experiences with modern technology and creative design.</p>
+                    <a href="projects.html" class="btn-neon">VIEW MY WORK</a>
+                </div>
+                <div class="col-lg-5 text-center mt-5 mt-lg-0 reveal">
+                    <img src="image copy 3.png" class="profile-frame img-fluid" alt="Hossam">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" style="padding: 100px 0;">
+        <div class="container text-center">
+            <h2 class="display-4 fw-bold mb-5 reveal">My <span class="text-neon">Services</span></h2>
+            <div class="row g-4">
+                <div class="col-md-4 reveal">
+                    <div class="glass-card">
+                        <i class="fas fa-code fa-3x text-neon mb-4"></i>
+                        <h4>Development</h4>
+                        <p class="text-secondary">Responsive and fast websites built with clean code.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="glass-card">
+                        <i class="fas fa-layer-group fa-3x text-neon mb-4"></i>
+                        <h4>UI/UX Design</h4>
+                        <p class="text-secondary">Modern interfaces designed for the best user experience.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="glass-card">
+                        <i class="fas fa-rocket fa-3x text-neon mb-4"></i>
+                        <h4>SEO Opt.</h4>
+                        <p class="text-secondary">Optimizing your site to rank higher on search engines.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section style="background: #080808; padding: 100px 0;">
+    <div class="container text-center">
+        <h2 class="display-4 fw-bold mb-5 reveal">Client <span class="text-neon">Reviews</span></h2>
+        <div class="row g-4">
+            <div class="col-md-4 reveal">
+                <div class="glass-card">
+                    <div class="text-neon mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-secondary">"Hossam is a master of his craft. The website he built is lightning fast!"</p>
+                    <h5 class="mt-4">- John Doe, CEO</h5>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="glass-card">
+                    <div class="text-neon mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-secondary">"Incredible attention to detail. The neon UI is exactly what we wanted."</p>
+                    <h5 class="mt-4">- Sarah Smith, Designer</h5>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="glass-card">
+                    <div class="text-neon mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-secondary">"Professional communication and top-tier code quality. Highly recommended."</p>
+                    <h5 class="mt-4">- Mike Ross, Founder</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section style="padding: 100px 0;">
+    <div class="container text-center">
+        <h2 class="display-4 fw-bold mb-5 reveal">Service <span class="text-neon">Plans</span></h2>
+        <div class="row g-4">
+            <div class="col-md-4 reveal">
+                <div class="glass-card border-secondary">
+                    <h3>Basic</h3>
+                    <h2 class="text-neon my-4">$199</h2>
+                    <ul class="list-unstyled text-secondary mb-5">
+                        <li>One Page Site</li>
+                        <li>Responsive Design</li>
+                        <li>SEO Basics</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline-success w-100">Choose Plan</a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="glass-card" style="border-color: var(--neon); transform: scale(1.05);">
+                    <span class="badge bg-success mb-2">Most Popular</span>
+                    <h3>Premium</h3>
+                    <h2 class="text-neon my-4">$499</h2>
+                    <ul class="list-unstyled text-secondary mb-5">
+                        <li>5 Pages Site</li>
+                        <li>Custom Animations</li>
+                        <li>Speed Optimization</li>
+                    </ul>
+                    <a href="contact.html" class="btn-neon w-100">Choose Plan</a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="glass-card border-secondary">
+                    <h3>Business</h3>
+                    <h2 class="text-neon my-4">$999</h2>
+                    <ul class="list-unstyled text-secondary mb-5">
+                        <li>Full E-Commerce</li>
+                        <li>24/7 Support</li>
+                        <li>API Integration</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline-success w-100">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer class="py-5 text-center border-top border-secondary">
+        <p class="text-secondary">© 2026 Crafted by <span class="text-neon">Hossam Hassan</span></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) reveals[i].classList.add("active");
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        window.onload = reveal;
+    </script>
+    
+</body>
+</html>

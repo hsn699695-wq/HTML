@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hossam Hassan | About Me</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --neon: #00ff88; --dark: #050505; --card: #111111; }
+        body { background-color: var(--dark); color: white; font-family: 'Poppins', sans-serif; }
+        .navbar { background: rgba(5, 5, 5, 0.95); border-bottom: 1px solid #222; }
+        .text-neon { color: var(--neon); }
+        .profile-frame { border: 4px solid var(--neon); border-radius: 20px; box-shadow: 0 0 30px var(--neon); }
+        .glass-card { background: var(--card); border: 1px solid #222; padding: 25px; border-radius: 15px; height: 100%; }
+        .progress { height: 10px; background: #222; border-radius: 10px; margin-bottom: 20px; }
+        .progress-bar { background: var(--neon); box-shadow: 0 0 10px var(--neon); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: 1s all ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-neon fw-bold" href="index.html">HOSSAM.</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li><a class="nav-link text-white" href="index.html">Home</a></li>
+                    <li><a class="nav-link text-neon" href="about.html">About</a></li>
+                    <li><a class="nav-link text-white" href="projects.html">Projects</a></li>
+                    <li><a class="nav-link text-white" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5 mt-5">
+        <div class="container">
+            <div class="row align-items-center reveal">
+                <div class="col-lg-6">
+                    <h2 class="display-4 fw-bold mb-4">Who <span class="text-neon">Am I?</span></h2>
+                    <p class="lead text-secondary">I'm Hossam Hassan, a Front-End Developer based in Egypt. I specialize in building high-performance websites that combine logic and aesthetics.</p>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="image copy.png" class="profile-frame img-fluid" style="max-height: 400px;">
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <h3 class="text-center mb-5 reveal text-neon">My Skill Set</h3>
+                <div class="col-md-6 reveal">
+                    <div class="glass-card">
+                        <h5>HTML5 & CSS3</h5>
+                        <div class="progress"><div class="progress-bar" style="width: 100%"></div></div>
+                        <h5>JavaScript (ES6+)</h5>
+                        <div class="progress"><div class="progress-bar" style="width: 85%"></div></div>
+                    </div>
+                </div>
+                <div class="col-md-6 reveal">
+                    <div class="glass-card">
+                        <h5>Bootstrap 5</h5>
+                        <div class="progress"><div class="progress-bar" style="width: 100%"></div></div>
+                        <h5>React.js</h5>
+                        <div class="progress"><div class="progress-bar" style="width: 75%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) reveals[i].classList.add("active");
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        window.onload = reveal;
+    </script>
+    <section style="background: #080808; padding: 100px 0;">
+    <div class="container">
+        <h2 class="text-center display-4 fw-bold mb-5 reveal">Career <span class="text-neon">Journey</span></h2>
+        <div class="row reveal">
+            <div class="col-md-6 border-end border-success">
+                <div class="p-4 mb-4 glass-card">
+                    <h4 class="text-neon">2026 - Present</h4>
+                    <h5>Senior Front-End Developer</h5>
+                    <p class="text-secondary">Leading a team of developers to create high-end web applications.</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="p-4 mb-4 glass-card">
+                    <h4 class="text-neon">2025 - 2026</h4>
+                    <h5>Junior Web Designer</h5>
+                    <p class="text-secondary">Started my career by mastering HTML/CSS and UI/UX fundamentals.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section style="padding: 100px 0;">
+    <div class="container">
+        <h2 class="text-center display-4 fw-bold mb-5 reveal">Common <span class="text-neon">Questions</span></h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-8 reveal">
+                <div class="glass-card mb-3">
+                    <h5>Q: What is your typical project timeline?</h5>
+                    <p class="text-secondary m-0">A: Most projects are completed within 2-4 weeks depending on complexity.</p>
+                </div>
+                <div class="glass-card">
+                    <h5>Q: Do you offer post-launch support?</h5>
+                    <p class="text-secondary m-0">A: Yes, I provide 3 months of free maintenance for all my clients.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</body>
+</html>
